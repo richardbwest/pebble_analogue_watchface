@@ -1,0 +1,26 @@
+{
+  "name": "Analogue Clock",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "keywords": ["pebble-watchface"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Analogue Watch",
+    "uuid": "13145678-1234-1234-1234-123456789abc",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "diorite"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [],
+    "resources": {
+      "media": []
+    }
+  }
+}
+
+
